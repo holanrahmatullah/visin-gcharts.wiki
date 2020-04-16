@@ -31,6 +31,8 @@ Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang da
 
 1. Lampirkan tautan librari Javascript pada elemen head. Update file application/views/visin.php:
 
+![B](https://user-images.githubusercontent.com/56098129/79426192-fa812b00-7fec-11ea-9b08-c5a187a2e0d5.PNG)
+
 ## Menyusun Problem Statement
 Berdasarkan data row yang sudah kita peroleh, problem statement dapat kita susun. Problem statement yang mungkin diperoleh dari data row terebut diantaranya adalah:
 1. Bagaimana data penjualan berdasarkan region.
