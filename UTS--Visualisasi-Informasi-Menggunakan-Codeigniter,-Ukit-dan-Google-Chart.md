@@ -128,5 +128,55 @@ Tampilan yang dihasilkan dari program diatas adalah:
 
 ![24](https://user-images.githubusercontent.com/56098129/79423099-336ad100-7fe8-11ea-9d7e-64c2a916c5f3.PNG)
 
+# Membuat Problem Statement Tambahan
+
+1. Bagaimana Data Produk Terjual Berdasarkan Region
+2. Bagaimana Total Penjualan berdasarkan bulan di tahun tertentu
+
+## Visualisasi
+
+### Data Terjual Berdasarkan Region
+* Update file controllers/Visin.php, untuk membuat fungsinya:
+
+![1](https://user-images.githubusercontent.com/56098129/79429869-4edad980-7ff2-11ea-9dc0-29ec44293949.PNG)
+
+* Selanjutnya,Lakukan pemanggilan fungsi di function index()
+
+![2](https://user-images.githubusercontent.com/56098129/79429872-4edad980-7ff2-11ea-91cb-937b253d5b96.PNG)
+
+* Melakukan penambahan file controller/view.php, untuk menampilkan Chart yang di inginkan:
+
+![3](https://user-images.githubusercontent.com/56098129/79429842-497d8f00-7ff2-11ea-8c29-c2d14e9ae936.PNG)
+![4](https://user-images.githubusercontent.com/56098129/79429848-4aaebc00-7ff2-11ea-9d21-88d9147483b4.PNG)
+
+* Membuat tampilan html pada body dan memanggil id nya
+
+![5](https://user-images.githubusercontent.com/56098129/79429850-4aaebc00-7ff2-11ea-86a2-ff4dcd840e5a.PNG)
+
+* Maka Hasilnya Akan seperti gambar berikut:
+
+![6](https://user-images.githubusercontent.com/56098129/79429852-4b475280-7ff2-11ea-9974-fe4868e3dbff.PNG)
+
+### Total Penjualan Berdasarkan Bulan di Tahun Tertentu
+
+* Update file controllers/Visin.php, untuk membuat fungsinya:
+
+![7](https://user-images.githubusercontent.com/56098129/79429855-4bdfe900-7ff2-11ea-8610-6d8f8cb31a23.PNG)
+
+![8](https://user-images.githubusercontent.com/56098129/79429858-4bdfe900-7ff2-11ea-9dc4-7b50f0c9b0c4.PNG)
+
+* Selanjutnya,Lakukan pemanggilan fungsi di function index()
+
+![9](https://user-images.githubusercontent.com/56098129/79429861-4c787f80-7ff2-11ea-88c1-15cfefd7cab5.PNG)
+
+* Melakukan penambahan file controller/view.php, untuk menampilkan Chart yang di inginkan
+
+![10](https://user-images.githubusercontent.com/56098129/79429863-4da9ac80-7ff2-11ea-9f2f-fc9100b75d3b.PNG)
+
+* Membuat tampilan html pada body dan memanggil id nya
+
+![11](https://user-images.githubusercontent.com/56098129/79429865-4e424300-7ff2-11ea-8bc0-676d531c3fa9.PNG)
+
+* Maka Hasilnya seperti gambar berikut:
 
 
