@@ -26,6 +26,11 @@ Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membu
 3. Buka file application/config/autoload.php dan cari baris kode $autoload['helper']=array(). Update menjadi $autoload['helper']=array('url') agar fungsi-fungsi berkaitan dengan URL dan URI dapat berfungsi seperti base_url()
 ![3](https://user-images.githubusercontent.com/56098129/79423058-2948d280-7fe8-11ea-99b8-05b04804404c.PNG)
 
+## Instalasi Google Charts
+Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter. Ikuti langkah berikut untuk memasang Google Charts kedalam Codeigniter.
+
+1. Lampirkan tautan librari Javascript pada elemen head. Update file application/views/visin.php:
+
 ## Menyusun Problem Statement
 Berdasarkan data row yang sudah kita peroleh, problem statement dapat kita susun. Problem statement yang mungkin diperoleh dari data row terebut diantaranya adalah:
 1. Bagaimana data penjualan berdasarkan region.
