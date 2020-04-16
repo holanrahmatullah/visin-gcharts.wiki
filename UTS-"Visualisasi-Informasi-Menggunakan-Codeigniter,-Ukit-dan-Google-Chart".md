@@ -179,4 +179,4 @@ Tampilan yang dihasilkan dari program diatas adalah:
 
 * Maka Hasilnya seperti gambar berikut:
 
-
+![12](https://user-images.githubusercontent.com/56098129/79430971-f278b980-7ff3-11ea-9d94-5f21a3f90450.PNG)
